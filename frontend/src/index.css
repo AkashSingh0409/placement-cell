@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+	@apply bg-gray-50 text-gray-900;
+}
+
+.container {
+	@apply max-w-6xl mx-auto px-4;
+}
+
+.input {
+	@apply w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-gray-400;
+}
+
+.btn-primary {
+	@apply inline-flex items-center justify-center bg-gray-900 text-white px-4 py-2 rounded-md hover:bg-gray-800 disabled:opacity-60;
+}
+
+.btn {
+	@apply inline-flex items-center justify-center bg-gray-100 text-gray-800 px-3 py-1.5 rounded-md hover:bg-gray-200;
+}
+
+.btn-danger {
+	@apply inline-flex items-center justify-center bg-red-600 text-white px-3 py-1.5 rounded-md hover:bg-red-700;
+}
